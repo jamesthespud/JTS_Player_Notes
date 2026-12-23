@@ -1,0 +1,11 @@
+<Bindings>
+    <Binding name="JTS_PLAYERNOTES_TOGGLE" header="JTS_PLAYERNOTES">
+        JTS_PlayerNotes_Toggle()
+    </Binding>
+    <Binding name="JTS_PLAYERNOTES_ADDTARGET">
+        JTS_PlayerNotes_AddTarget()
+    </Binding>
+    <Binding name="JTS_PLAYERNOTES_NOTETARGET">
+        JTS_PlayerNotes_NoteTarget()
+    </Binding>
+</Bindings>

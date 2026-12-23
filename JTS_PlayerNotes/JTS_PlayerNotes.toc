@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: |cff33ff99JTS Player Notes|r
+## Notes: Remember players. A Kill on Sight list that asks when someone kills you, and notes on people you have grouped with.
+## Author: James
+## Category: JTS Suite
+## X-Suite: JTS Suite
+## Version: 1.0.0
+## X-License: MIT
+## SavedVariables: JTS_PlayerNotesDB
+## IconTexture: Interface\AddOns\JTS_PlayerNotes\Icon
+## AddonCompartmentFunc: JTS_PlayerNotes_Toggle
+
+Core.lua
+Reasons.lua
+Database.lua
+TextFormat.lua
+Widgets.lua
+ClassicWidgets.lua
+Prompt.lua
+Tracker.lua
+Group.lua
+Window.lua
+Minimap.lua
+Commands.lua
